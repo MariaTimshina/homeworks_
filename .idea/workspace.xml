@@ -4,21 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9d709ec1-0e09-47b2-aec1-801926a80126" name="Changes" comment="" />
+    <list default="true" id="c6758f36-52b3-47f9-a0c6-f2987fd74deb" name="Changes" comment="Add solution for Lesson 2.3" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../Lesson_2.4" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../Lesson_2.3" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -34,23 +27,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0310342052568529" />
-      <entry key="MS500" value="1.5358063141321743" />
-      <entry key="S2" value="2.2776943434647814" />
-      <entry key="S5" value="2.651075001752692" />
-      <entry key="S10" value="2.8133192859471468" />
-      <entry key="S30" value="2.934811167061255" />
-      <entry key="S60" value="2.967018733334025" />
-      <entry key="M2" value="2.983411361087504" />
-      <entry key="M5" value="2.993340855540934" />
-      <entry key="M10" value="2.996666465572349" />
-      <entry key="M15" value="2.9977767621826645" />
-      <entry key="M30" value="2.998887940063976" />
-      <entry key="H1" value="2.9994438597261386" />
-      <entry key="H2" value="2.999721902280478" />
-      <entry key="H4" value="2.999860944243825" />
-      <entry key="D1" value="2.9999768230827373" />
-      <entry key="W1" value="2.99999668898836" />
+      <entry key="MS100" value="1.000000000153611" />
+      <entry key="MS500" value="1.0108964348933624" />
+      <entry key="S2" value="1.323088207659373" />
+      <entry key="S5" value="1.6363974676379716" />
+      <entry key="S10" value="1.797745239809033" />
+      <entry key="S30" value="1.9274448069331829" />
+      <entry key="S60" value="1.9630393589740676" />
+      <entry key="M2" value="1.9813456878053053" />
+      <entry key="M5" value="1.9924960965634426" />
+      <entry key="M10" value="1.9962409831779873" />
+      <entry key="M15" value="1.9974924161335097" />
+      <entry key="M30" value="1.998745421082625" />
+      <entry key="H1" value="1.9993725136717664" />
+      <entry key="H2" value="1.999686207603049" />
+      <entry key="H4" value="1.9998430914913845" />
+      <entry key="D1" value="1.9999738468719919" />
+      <entry key="W1" value="1.9999962637969788" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -72,30 +65,30 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9547521968217119" />
-      <entry key="MS500" value="1.510274911903031" />
-      <entry key="S2" value="2.267403499237245" />
-      <entry key="S5" value="2.6461512155428646" />
-      <entry key="S10" value="2.8106809527338092" />
-      <entry key="S30" value="2.933887581661689" />
-      <entry key="S60" value="2.9665510833470097" />
-      <entry key="M2" value="2.9831760450241895" />
-      <entry key="M5" value="2.99324636777962" />
-      <entry key="M10" value="2.9966191611767488" />
-      <entry key="M15" value="2.9977452124494315" />
-      <entry key="M30" value="2.9988721584571674" />
-      <entry key="H1" value="2.999435967236666" />
-      <entry key="H2" value="2.9997179556140967" />
-      <entry key="H4" value="2.999858970805207" />
-      <entry key="D1" value="2.9999764941616567" />
-      <entry key="W1" value="2.999996641999276" />
+      <entry key="MS100" value="0.9460576468182086" />
+      <entry key="MS500" value="0.9988185991276736" />
+      <entry key="S2" value="1.3122479038745298" />
+      <entry key="S5" value="1.6288812152411678" />
+      <entry key="S10" value="1.7931645005441168" />
+      <entry key="S30" value="1.9256970208977258" />
+      <entry key="S60" value="1.96213512689632" />
+      <entry key="M2" value="1.9808857676178098" />
+      <entry key="M5" value="1.9923102267640476" />
+      <entry key="M10" value="1.9961477289026872" />
+      <entry key="M15" value="1.9974301754639252" />
+      <entry key="M30" value="1.998714265126288" />
+      <entry key="H1" value="1.9993569267797302" />
+      <entry key="H2" value="1.9996784119275033" />
+      <entry key="H4" value="1.9998391930960968" />
+      <entry key="D1" value="1.999973197062" />
+      <entry key="W1" value="1.999996170965083" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 6,
+  &quot;associatedIndex&quot;: 5,
   &quot;fromUser&quot;: false
 }</component>
-  <component name="ProjectId" id="3Mjg9nTh68ypTgZeoNg0Sr8LSGm" />
+  <component name="ProjectId" id="3MjaP1yeZlTCGRfBrmYuvm4ZPQK" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -103,28 +96,21 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
-    "Application.MainShapes.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "#2 on Lesson__2.3",
+    "git.auto.fetch.suggestion.counter": "1",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/masha/IdeaProjects/Lesson_2.4/src/main/java/com/github/MariaTimshina/Main.java"
+    "onboarding.tips.debug.path": "C:/Users/masha/IdeaProjects/Lesson_2.3/src/main/java/com/github/MariaTimshina/Main.java"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\masha\IdeaProjects\Lesson_2.4\Lesson_2.3" />
-    </key>
-  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -134,23 +120,43 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="9d709ec1-0e09-47b2-aec1-801926a80126" name="Changes" comment="" />
-      <created>1795869244775</created>
+      <changelist id="c6758f36-52b3-47f9-a0c6-f2987fd74deb" name="Changes" comment="" />
+      <created>1795866420635</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795869244775</updated>
+      <updated>1795866420635</updated>
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add lesson 2.4" />
-    <MESSAGE value="Resolve readme conflict" />
-    <MESSAGE value="Move lesson 2.4 to folder" />
-    <MESSAGE value="Create README.md" />
-    <MESSAGE value="Move lesson 2.3 to folder" />
-    <option name="LAST_COMMIT_MESSAGE" value="Move lesson 2.3 to folder" />
+    <MESSAGE value="Add lesson 2.3 to homeworks" />
+    <MESSAGE value="Merge remote changes, keeping local files" />
+    <MESSAGE value="Add solution for Lesson 2.3" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add solution for Lesson 2.3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../Lesson_2.3/src/main/java/com/github/MariaTimshina/Main.java</url>
+          <line>66</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
