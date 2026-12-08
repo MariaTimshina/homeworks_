@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9d709ec1-0e09-47b2-aec1-801926a80126" name="Changes" comment="Add code for Lesson 2.2">
-      <change afterPath="$PROJECT_DIR$/../Lesson_2.4/Lesson_2.5/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Lesson_2.4/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Lesson_2.4/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Lesson_2.4/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Lesson_2.4/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Lesson_2.4/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Lesson_2.4/.idea/misc.xml" afterDir="false" />
@@ -45,23 +44,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0310342052568529" />
-      <entry key="MS500" value="1.5358063141321743" />
-      <entry key="S2" value="2.2776943434647814" />
-      <entry key="S5" value="2.651075001752692" />
-      <entry key="S10" value="2.8133192859471468" />
-      <entry key="S30" value="2.934811167061255" />
-      <entry key="S60" value="2.967018733334025" />
-      <entry key="M2" value="2.983411361087504" />
-      <entry key="M5" value="2.993340855540934" />
-      <entry key="M10" value="2.996666465572349" />
-      <entry key="M15" value="2.9977767621826645" />
-      <entry key="M30" value="2.998887940063976" />
-      <entry key="H1" value="2.9994438597261386" />
-      <entry key="H2" value="2.999721902280478" />
-      <entry key="H4" value="2.999860944243825" />
-      <entry key="D1" value="2.9999768230827373" />
-      <entry key="W1" value="2.99999668898836" />
+      <entry key="MS100" value="1.0000000000001532" />
+      <entry key="MS500" value="1.0027355298420577" />
+      <entry key="S2" value="1.270569330803223" />
+      <entry key="S5" value="2.1922388879655315" />
+      <entry key="S10" value="3.3384169274904574" />
+      <entry key="S30" value="4.848307835391365" />
+      <entry key="S60" value="5.382227529668288" />
+      <entry key="M2" value="5.6798180657892985" />
+      <entry key="M5" value="5.869104611770042" />
+      <entry key="M10" value="5.934072237338409" />
+      <entry key="M15" value="5.955940750709682" />
+      <entry key="M30" value="5.977916489014384" />
+      <entry key="H1" value="5.988944738576755" />
+      <entry key="H2" value="5.994468988502852" />
+      <entry key="H4" value="5.997233648516569" />
+      <entry key="D1" value="5.999538823910521" />
+      <entry key="W1" value="5.999934114823138" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -83,23 +82,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9547521968217119" />
-      <entry key="MS500" value="1.510274911903031" />
-      <entry key="S2" value="2.267403499237245" />
-      <entry key="S5" value="2.6461512155428646" />
-      <entry key="S10" value="2.8106809527338092" />
-      <entry key="S30" value="2.933887581661689" />
-      <entry key="S60" value="2.9665510833470097" />
-      <entry key="M2" value="2.9831760450241895" />
-      <entry key="M5" value="2.99324636777962" />
-      <entry key="M10" value="2.9966191611767488" />
-      <entry key="M15" value="2.9977452124494315" />
-      <entry key="M30" value="2.9988721584571674" />
-      <entry key="H1" value="2.999435967236666" />
-      <entry key="H2" value="2.9997179556140967" />
-      <entry key="H4" value="2.999858970805207" />
-      <entry key="D1" value="2.9999764941616567" />
-      <entry key="W1" value="2.999996641999276" />
+      <entry key="MS100" value="0.9460576467257398" />
+      <entry key="MS500" value="0.9916725252559971" />
+      <entry key="S2" value="1.2666108138047325" />
+      <entry key="S5" value="2.187687448722513" />
+      <entry key="S10" value="3.3340342400641516" />
+      <entry key="S30" value="4.845896282698467" />
+      <entry key="S60" value="5.380852526354042" />
+      <entry key="M2" value="5.679083341449715" />
+      <entry key="M5" value="5.8687987006250175" />
+      <entry key="M10" value="5.93391721824001" />
+      <entry key="M15" value="5.955836941544414" />
+      <entry key="M30" value="5.977864351737828" />
+      <entry key="H1" value="5.9889186115495825" />
+      <entry key="H2" value="5.994455910365038" />
+      <entry key="H4" value="5.997227105788226" />
+      <entry key="D1" value="5.999537732947255" />
+      <entry key="W1" value="5.999933958958785" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,27 +110,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MainShapes.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/masha/IdeaProjects/Lesson_2.4/Lesson_2.2&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/masha/IdeaProjects/Lesson_2.4/Lesson_2.5/src/main/java/com/github/MariaTimshina/Main.java&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Homework.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MainShapes.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "Lesson__2.6",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/masha/IdeaProjects/Lesson_2.4/Lesson_2.2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/masha/IdeaProjects/Lesson_2.6/src/main/java/com/github/MariaTimshina/Main.java"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\masha\IdeaProjects\Lesson_2.4\Lesson_2.2" />
